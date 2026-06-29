@@ -1,0 +1,11 @@
+"CustomerID","Gender","Senior Citizen","Partner","Dependents","Contract","Internet Service","Payment Method","Tenure Months","Monthly Charges","CLTV","Churn Score","Churn Label","faixa_permanencia","faixa_risco"
+"3668-QPYBK",Male,No,No,No,Month-to-month,DSL,Mailed check,2,"53,85",3239,86,Yes,"0-12 meses",Crítico
+"9237-HQITU",Female,No,No,Yes,Month-to-month,Fiber optic,Electronic check,2,"70,7",2701,67,Yes,"0-12 meses",Alto
+"9305-CDSKC",Female,No,No,Yes,Month-to-month,Fiber optic,Electronic check,8,"99,65",5372,86,Yes,"0-12 meses",Crítico
+"7892-POOKP",Female,No,Yes,Yes,Month-to-month,Fiber optic,Electronic check,28,"104,8",5003,84,Yes,"25-48 meses",Crítico
+"0280-XJGEX",Male,No,No,Yes,Month-to-month,Fiber optic,Bank transfer (automatic),49,"103,7",5340,89,Yes,"49-72 meses",Crítico
+"4190-MFLUW",Female,No,Yes,No,Month-to-month,DSL,Credit card (automatic),10,"55,2",5925,78,Yes,"0-12 meses",Alto
+"8779-QRDMV",Male,Yes,No,No,Month-to-month,DSL,Electronic check,1,"39,65",5433,100,Yes,"0-12 meses",Crítico
+"1066-JKSGK",Male,No,No,No,Month-to-month,No,Mailed check,1,"20,15",4832,92,Yes,"0-12 meses",Crítico
+"6467-CHFZW",Male,No,Yes,Yes,Month-to-month,Fiber optic,Electronic check,47,"99,35",5789,77,Yes,"25-48 meses",Alto
+"8665-UTDHZ",Male,No,Yes,No,Month-to-month,DSL,Electronic check,1,"30,2",2915,97,Yes,"0-12 meses",Crítico
